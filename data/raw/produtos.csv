@@ -1,0 +1,63 @@
+﻿id_produto;nome_produto;categoria;preco_referencia_mt;custo_referencia_mt
+P001;Portátil Core i3 8GB 256GB SSD;Portáteis;39000;31590
+P002;Portátil Core i5 8GB 512GB SSD;Portáteis;54000;44280
+P003;Portátil Core i5 16GB 512GB SSD;Portáteis;65000;52650
+P004;Portátil Ryzen 5 8GB 512GB SSD;Portáteis;50500;40400
+P005;Portátil Ryzen 7 16GB 512GB SSD;Portáteis;74500;60350
+P006;Portátil Core i7 16GB 1TB SSD;Portáteis;96000;79680
+P007;Portátil de entrada 8GB 256GB;Portáteis;27500;22550
+P008;Desktop Core i3 8GB 256GB SSD;Desktops;32500;26650
+P009;Desktop Core i5 8GB 512GB SSD;Desktops;53500;43340
+P010;Desktop Core i7 16GB 512GB SSD;Desktops;82500;68480
+P011;Mini PC 8GB 256GB SSD;Desktops;28500;23370
+P012;Impressora jacto de tinta simples;Impressoras;6700;5230
+P013;Impressora multifunções jacto de tinta;Impressoras;12500;9620
+P014;Impressora laser monocromática;Impressoras;18500;14800
+P015;Impressora laser multifunções;Impressoras;32500;26320
+P016;Impressora térmica 80mm;Impressoras;6500;4880
+P017;Monitor LED 19 polegadas;Monitores;7800;6010
+P018;Monitor LED 22 polegadas;Monitores;10900;8610
+P019;Monitor IPS 24 polegadas;Monitores;14500;11600
+P020;Monitor IPS 27 polegadas;Monitores;18500;14990
+P021;Monitor gaming 27 polegadas;Monitores;27000;21870
+P022;Rato óptico com fio;Acessórios;450;300
+P023;Rato sem fios;Acessórios;950;650
+P024;Teclado USB;Acessórios;1200;840
+P025;Teclado sem fios;Acessórios;2300;1630
+P026;Combo teclado e rato;Acessórios;1950;1350
+P027;Tapete de rato;Acessórios;350;220
+P028;Auscultadores com microfone;Acessórios;1650;1120
+P029;Coluna Bluetooth compacta;Acessórios;2300;1610
+P030;Webcam Full HD;Acessórios;3900;2850
+P031;Cabo HDMI 2 metros;Acessórios;650;420
+P032;Cabo USB-C 1 metro;Acessórios;550;360
+P033;Hub USB 4 portas;Acessórios;1250;860
+P034;Mochila para portátil;Acessórios;2200;1520
+P035;Base de arrefecimento para portátil;Acessórios;2550;1780
+P036;Adaptador USB-C para HDMI;Acessórios;1800;1220
+P037;Pen USB 32GB;Armazenamento;650;440
+P038;Pen USB 64GB;Armazenamento;950;660
+P039;Cartão microSD 64GB;Armazenamento;1150;820
+P040;SSD SATA 240GB;Armazenamento;2350;1720
+P041;SSD SATA 480GB;Armazenamento;3650;2740
+P042;SSD NVMe 512GB;Armazenamento;4550;3370
+P043;SSD NVMe 1TB;Armazenamento;7900;6160
+P044;Disco externo USB 1TB;Armazenamento;6200;4840
+P045;Router Wi-Fi doméstico;Redes;2800;2040
+P046;Router Wi-Fi dual band;Redes;4500;3330
+P047;Switch Ethernet 5 portas;Redes;1950;1380
+P048;Switch Ethernet 8 portas;Redes;3500;2560
+P049;Repetidor Wi-Fi;Redes;2250;1580
+P050;Cabo de rede Cat6 3 metros;Redes;550;350
+P051;Placa de rede USB Wi-Fi;Redes;1150;790
+P052;Memória RAM DDR4 8GB;Componentes;2750;2010
+P053;Memória RAM DDR4 16GB;Componentes;4750;3610
+P054;Memória RAM DDR5 16GB;Componentes;6100;4760
+P055;Fonte ATX 500W;Componentes;3900;2850
+P056;Cooler para processador;Componentes;1850;1280
+P057;Pasta térmica 4g;Componentes;500;300
+P058;Caixa externa para SSD;Componentes;1250;850
+P059;UPS 650VA;Energia;5850;4500
+P060;UPS 1200VA;Energia;11200;8850
+P061;Extensão eléctrica 5 tomadas;Energia;1050;710
+P062;Protector contra sobretensão;Energia;1500;1050
