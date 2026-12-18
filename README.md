@@ -4,13 +4,31 @@ Projecto de aprendizagem de análise de vendas, com dados sintéticos de 2025 de
 
 ## Estado do projecto
 
-Foram concluídos o diagnóstico dos dados em Python, a modelação da base de dados, a carga e validação em PostgreSQL e as consultas de análise em SQL. As consultas cobrem receitas, rentabilidade, desempenho das lojas e dos produtos, métodos de pagamento, cancelamentos e reconciliação financeira. A etapa de Power BI está prevista.
+Foram concluídos o diagnóstico dos dados em Python, a modelação da base de dados, a carga e validação em PostgreSQL e as consultas de análise em SQL. As consultas cobrem receitas, rentabilidade, desempenho das lojas e dos produtos, métodos de pagamento, cancelamentos e reconciliação financeira. O Dashboard Executivo já está disponível no ficheiro Power BI do projecto.
+
+## Dashboard Executivo
+
+![Dashboard Executivo da MaputoTech Comercial em 2025, com os filtros Loja e Mês em Tudo](docs/images/dashboard_executivo.png)
+
+O dashboard apresenta os resultados das vendas sintéticas de 2025. Os totais financeiros abaixo referem-se às vendas concluídas e seguem os valores de controlo da [validação SQL](sql/08_final_validation.sql).
+
+| Indicador | Valor |
+| --- | ---: |
+| Receita | 159 695 300 MT |
+| Custo | 122 854 650 MT |
+| Lucro bruto | 36 840 650 MT |
+| Margem bruta | 23,07% |
+| Ticket médio | 10 947,03 MT |
+| Vendas concluídas | 14 588 |
+
+Para consultar o dashboard, abre [MaputoTech_Sales_BI.pbix](powerbi/MaputoTech_Sales_BI.pbix) no Power BI Desktop e selecciona o separador **Dashboard Executivo**.
 
 ## Ficheiros
 
 - `data/raw/` — ficheiros CSV sintéticos de origem.
 - `python/` — diagnóstico de qualidade, reconciliação financeira e teste interactivo de ligação ao PostgreSQL.
 - `sql/` — criação das tabelas, carga dos CSV, consultas de análise e validação.
+- `powerbi/` — ficheiro do Dashboard Executivo.
 - `docs/` — documentação do projecto e relatório de qualidade.
 
 ## Execução
